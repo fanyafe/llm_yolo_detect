@@ -147,16 +147,15 @@ pip install ultralytics torch torchvision
 
 ### 1. 配置LLM服务器
 
-创建 `config_local.py` 文件（已包含在 `.gitignore` 中）：
+修改 `config.py` 文件，添加视觉大模型地址：
 
 ```python
 # config_local.py
 DEFAULT_SERVERS = [
     "http://your-llm-server:port/v1/chat/completions",
+    "http://your-llm-server:port/v1/chat/completions"
 ]
 ```
-
-> **提示**：`config_local.py` 用于存放敏感配置（如内网IP、API密钥），不会被提交到Git。
 
 ### 2. 下载YOLO权重文件（可选）
 
